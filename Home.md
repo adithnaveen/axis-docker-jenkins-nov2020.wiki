@@ -39,31 +39,7 @@ axis-app:1
 axis-app:2 
 axis-app:3 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ 
 
 pushing -> hub.docker.com 
 Docker Volumes 
@@ -169,64 +145,64 @@ CMD (Jenkins)  CI/CD
 
 
 
-pipeline {
-	stages {
-		stage('build') {
-			script {
-				groovy script (conditon, try-catch, loop )
-				if script returns true 
+`pipeline {`
+	`stages {`
+		`stage('build') {`
+			`script {`
+				`groovy script (conditon, try-catch, loop )`
+				`if script returns true `
 
-				try{
+				`try{`
 
-					if(BRANCH_NAME='dev')
+					`if(BRANCH_NAME='dev')`
 			
-				}catch(e){
-					print(e)
-				}
+				`}catch(e){`
+					`print(e)`
+				`}`
 
-				steps {	}
-			}
-			steps {
-			}
-		}
-		stage('test') {
-			steps {
-			}
-		}
-		stage('deploy') {
-			steps {
-			}
-		}				
-	}
-}
-
-
+				`steps {	}`
+			`}`
+			`steps {`
+			`}`
+		`}`
+		`stage('test') {`
+			`steps {`
+			`}`
+		`}`
+		`stage('deploy') {`
+			`steps {`
+			`}`
+		`}				`
+	`}`
+`}`
 
 
 
 
 
-pipeline {
-    agent any
 
-    stages {
-        stage('Build') {
-            steps {
-                echo 'Building..'
-            }
-        }
-        stage('Test') {
-            steps {
-                echo 'Testing..'
-            }
-        }
-        stage('Deploy') {
-            steps {
-                echo 'Deploying....'
-            }
-        }
-    }
-}
+
+`pipeline {`
+    `agent any`
+
+    `stages {`
+        `stage('Build') {`
+            `steps {`
+                `echo 'Building..'`
+            `}`
+        `}`
+        `stage('Test') {`
+            `steps {`
+                `echo 'Testing..'`
+            `}`
+        `}`
+        `stage('Deploy') {`
+            `steps {`
+                `echo 'Deploying....'`
+            `}`
+        `}`
+    `}`
+`}`
 
 
 
