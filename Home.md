@@ -7,9 +7,12 @@ To know how to create containers / Images
 Concept of Containers 
 
 
-docker pull ubuntu 
-docker pull openjdk 
+> docker pull ubuntu 
 
+> docker pull openjdk 
+
+## 
+***
 TODO 
 
 Docker with Tags 
